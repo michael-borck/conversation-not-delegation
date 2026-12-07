@@ -928,6 +928,20 @@ For an exploratory check, compare short descriptions of an academic and a profes
 
 Repeated, controlled comparisons can provide stronger evidence, but prompt choices and sampling still affect the results. A model's explanation of its own defaults is another claim to examine. For real hiring or other consequential decisions, an informal prompting exercise is not a fairness audit.
 
+## When “slop” is the whole argument
+
+“AI slop” began as a narrow complaint and became a general insult. Simon Willison, who helped popularise the word, kept it for content that is “mindlessly generated and thrust upon someone who didn’t ask for it”, and said plainly that not all AI-generated content is slop.  His test concerns behaviour. Did anyone review the work? Does anyone answer for it?
+
+Used loosely, the word does the job of the dismissal trap above. It rejects work by its origin and saves the trouble of examining it. That is why the argument about slop so often turns into an argument about who is allowed to make things. One side sees newcomers flooding a field with work nobody checked. The other sees established practitioners defending a gate that used to be held shut by cost and training. Each is describing something real.
+
+What changed is a signal. Fluent prose, tidy structure and a finished look used to take effort, so they were a rough hint that someone had cared. A model now supplies all three in seconds. The hint has gone, and the average level of polish has moved up with it. Earlier tools did something similar on a smaller scale: desktop publishing made clean layout ordinary, and slide software made any argument look organised. 
+
+It is tempting to conclude that good work will rise above the new average by itself. The evidence gathered so far is mixed. Where people have rebuilt how they judge work, by checking sources, asking for the process, or having the author explain it, careful work does separate from fluent filler. Where they have not, volume alone can bury it, because producing a plausible page now costs far less than checking one. 
+
+So the useful response to “that is slop” is a question about substance. What was checked, and against what? Who stands behind it? Can the person explain the choices in it? Those questions apply equally to work made with a model and work made without one, and they are the checks this chapter has already described. A newcomer whose work passes them has met the standard. An expert whose work does not has only a reputation.
+
+The label is still worth keeping for its narrow sense: unreviewed output pushed onto people who did not ask for it. That describes conduct, and you can avoid it. Design the Game, Direct the AI follows one hobby community through this argument, and Speak Software treats the version that concerns code.
+
 ## Preserve the check when you revise
 
 A conversation can help expose these traps, but more dialogue does not ensure that they disappear. Keep the original claim, the evidence you found, and the resulting correction. Otherwise, a smoother revision can hide that the source is still missing.
